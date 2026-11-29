@@ -17,12 +17,12 @@ maintainers = ["Evan You"]
 [links]
   github = "vuejs/core"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 55088
-  forks = 9320
-  contributors = 435
-  commits_30d = 69
-  commits_90d = 146
+  updated_at = "2026-11-29"
+  stars = 55110
+  forks = 9304
+  contributors = 436
+  commits_30d = 73
+  commits_90d = 141
   bus_factor_people = 2
   contributors_90d = 41
   commits_sample_truncated = false

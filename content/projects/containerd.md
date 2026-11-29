@@ -6,23 +6,23 @@ logo = "/images/logos/containerd.svg"
 description = 'Industry-standard container runtime'
 
 [health]
-  score = 90
+  score = 82
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "low"
+  bus_factor = "medium"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "containerd/containerd"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 21521
-  forks = 4224
-  contributors = 420
-  commits_30d = 155
-  commits_90d = 495
-  bus_factor_people = 3
+  updated_at = "2026-11-29"
+  stars = 21547
+  forks = 4232
+  contributors = 421
+  commits_30d = 161
+  commits_90d = 462
+  bus_factor_people = 2
   contributors_90d = 30
   commits_sample_truncated = true
   contributors_unavailable = false

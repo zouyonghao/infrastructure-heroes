@@ -7,24 +7,24 @@ description = 'Full-stack Ruby web framework'
 maintainers = ["David Heinemeier Hansson"]
 
 [health]
-  score = 92
+  score = 84
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "low"
+  bus_factor = "medium"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "rails/rails"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 59111
-  forks = 23081
+  updated_at = "2026-11-29"
+  stars = 59084
+  forks = 22953
   contributors = 371
-  commits_30d = 815
-  commits_90d = 1772
-  bus_factor_people = 3
-  contributors_90d = 43
+  commits_30d = 901
+  commits_90d = 1992
+  bus_factor_people = 2
+  contributors_90d = 28
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

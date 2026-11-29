@@ -17,14 +17,14 @@ maintainers = ["Sebastian McKenzie"]
 [links]
   github = "babel/babel"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 44071
-  forks = 6058
-  contributors = 413
-  commits_30d = 158
-  commits_90d = 241
+  updated_at = "2026-11-29"
+  stars = 44074
+  forks = 6093
+  contributors = 414
+  commits_30d = 171
+  commits_90d = 289
   bus_factor_people = 1
-  contributors_90d = 22
+  contributors_90d = 18
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

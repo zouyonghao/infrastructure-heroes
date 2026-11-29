@@ -16,14 +16,14 @@ description = 'Kubernetes package manager'
 [links]
   github = "helm/helm"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 30459
-  forks = 7926
+  updated_at = "2026-11-29"
+  stars = 30519
+  forks = 7939
   contributors = 369
-  commits_30d = 31
-  commits_90d = 103
+  commits_30d = 29
+  commits_90d = 100
   bus_factor_people = 1
-  contributors_90d = 25
+  contributors_90d = 24
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

@@ -6,7 +6,7 @@ logo = "/images/logos/cockroachdb.svg"
 description = 'Distributed SQL database'
 
 [health]
-  score = 30
+  score = 28
   funding = "unknown"
   maintenance = "moderate"
   contributors = "critical"
@@ -16,9 +16,9 @@ description = 'Distributed SQL database'
 [links]
   github = "cockroachdb/cockroach"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 32638
-  forks = 4176
+  updated_at = "2026-11-29"
+  stars = 32643
+  forks = 4174
   contributors = 306
   commits_30d = 0
   commits_90d = 11

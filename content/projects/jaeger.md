@@ -16,14 +16,14 @@ description = 'Distributed tracing system'
 [links]
   github = "jaegertracing/jaeger"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 23439
-  forks = 3268
+  updated_at = "2026-11-29"
+  stars = 23456
+  forks = 3290
   contributors = 432
-  commits_30d = 148
-  commits_90d = 399
+  commits_30d = 158
+  commits_90d = 395
   bus_factor_people = 2
-  contributors_90d = 55
+  contributors_90d = 49
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

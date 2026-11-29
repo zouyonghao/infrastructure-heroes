@@ -17,14 +17,14 @@ maintainers = ["Rasmus Lerdorf"]
 [links]
   github = "php/php-src"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 41851
-  forks = 8527
+  updated_at = "2026-11-29"
+  stars = 41876
+  forks = 8544
   contributors = 229
-  commits_30d = 1365
-  commits_90d = 3019
+  commits_30d = 1311
+  commits_90d = 3240
   bus_factor_people = 4
-  contributors_90d = 27
+  contributors_90d = 29
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

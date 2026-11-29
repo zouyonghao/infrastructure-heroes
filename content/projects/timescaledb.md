@@ -16,12 +16,12 @@ description = 'PostgreSQL for time-series data'
 [links]
   github = "timescale/timescaledb"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 23887
-  forks = 1192
+  updated_at = "2026-11-29"
+  stars = 23906
+  forks = 1189
   contributors = 123
-  commits_30d = 138
-  commits_90d = 337
+  commits_30d = 181
+  commits_90d = 376
   bus_factor_people = 2
   contributors_90d = 19
   commits_sample_truncated = true

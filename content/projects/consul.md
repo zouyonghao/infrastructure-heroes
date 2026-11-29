@@ -7,7 +7,7 @@ description = 'Service mesh and discovery'
 maintainers = ["Mitchell Hashimoto"]
 
 [health]
-  score = 94
+  score = 96
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -17,14 +17,14 @@ maintainers = ["Mitchell Hashimoto"]
 [links]
   github = "hashicorp/consul"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 30118
+  updated_at = "2026-11-29"
+  stars = 30127
   forks = 4636
   contributors = 349
-  commits_30d = 18
-  commits_90d = 84
+  commits_30d = 28
+  commits_90d = 96
   bus_factor_people = 6
-  contributors_90d = 22
+  contributors_90d = 23
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

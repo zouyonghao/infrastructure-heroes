@@ -17,14 +17,14 @@ maintainers = ["Jessie Frazelle", "Kelsey Hightower"]
 [links]
   github = "kubernetes/kubernetes"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 129305
-  forks = 45096
-  contributors = 354
-  commits_30d = 1518
-  commits_90d = 3480
+  updated_at = "2026-11-29"
+  stars = 129338
+  forks = 45014
+  contributors = 353
+  commits_30d = 1221
+  commits_90d = 3318
   bus_factor_people = 3
-  contributors_90d = 34
+  contributors_90d = 38
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

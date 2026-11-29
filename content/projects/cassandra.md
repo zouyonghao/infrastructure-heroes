@@ -15,14 +15,14 @@ description = 'Distributed NoSQL database'
 [links]
   github = "apache/cassandra"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 10159
-  forks = 4076
+  updated_at = "2026-11-29"
+  stars = 10167
+  forks = 4055
   contributors = 270
-  commits_30d = 182
-  commits_90d = 420
+  commits_30d = 156
+  commits_90d = 426
   bus_factor_people = 2
-  contributors_90d = 28
+  contributors_90d = 27
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

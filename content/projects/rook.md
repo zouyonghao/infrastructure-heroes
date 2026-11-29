@@ -16,14 +16,14 @@ description = 'Cloud-native storage orchestrator'
 [links]
   github = "rook/rook"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 13714
-  forks = 2879
-  contributors = 378
-  commits_30d = 181
-  commits_90d = 493
+  updated_at = "2026-11-29"
+  stars = 13723
+  forks = 2883
+  contributors = 377
+  commits_30d = 203
+  commits_90d = 484
   bus_factor_people = 2
-  contributors_90d = 24
+  contributors_90d = 26
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

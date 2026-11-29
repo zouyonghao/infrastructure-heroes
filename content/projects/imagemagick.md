@@ -6,24 +6,24 @@ logo = "/images/logos/imagemagick.svg"
 description = 'Image manipulation toolkit'
 
 [health]
-  score = 77
+  score = 57
   funding = "unknown"
   maintenance = "active"
-  contributors = "healthy"
+  contributors = "declining"
   bus_factor = "high"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "ImageMagick/ImageMagick"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 17911
-  forks = 1714
-  contributors = 224
-  commits_30d = 288
-  commits_90d = 672
+  updated_at = "2026-11-29"
+  stars = 17963
+  forks = 1718
+  contributors = 226
+  commits_30d = 437
+  commits_90d = 823
   bus_factor_people = 1
-  contributors_90d = 10
+  contributors_90d = 5
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

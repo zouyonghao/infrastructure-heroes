@@ -17,12 +17,12 @@ maintainers = ["Mark Adler"]
 [links]
   github = "madler/zlib"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 7244
-  forks = 2914
+  updated_at = "2026-11-29"
+  stars = 7275
+  forks = 2922
   contributors = 105
-  commits_30d = 107
-  commits_90d = 131
+  commits_30d = 78
+  commits_90d = 142
   bus_factor_people = 1
   contributors_90d = 32
   commits_sample_truncated = false

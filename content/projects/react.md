@@ -7,7 +7,7 @@ description = 'JavaScript library for building UIs'
 maintainers = ["Jordan Walke", "Dan Abramov"]
 
 [health]
-  score = 98
+  score = 90
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -17,14 +17,14 @@ maintainers = ["Jordan Walke", "Dan Abramov"]
 [links]
   github = "facebook/react"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 252851
-  forks = 51809
+  updated_at = "2026-11-29"
+  stars = 252921
+  forks = 51892
   contributors = 409
   commits_30d = 67
-  commits_90d = 161
-  bus_factor_people = 5
-  contributors_90d = 47
+  commits_90d = 155
+  bus_factor_people = 4
+  contributors_90d = 46
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

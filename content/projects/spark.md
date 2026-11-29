@@ -6,7 +6,7 @@ logo = "/images/logos/spark.svg"
 description = 'Unified analytics engine'
 
 [health]
-  score = 82
+  score = 90
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -16,14 +16,14 @@ description = 'Unified analytics engine'
 [links]
   github = "apache/spark"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 44595
-  forks = 29531
+  updated_at = "2026-11-29"
+  stars = 44669
+  forks = 29540
   contributors = 331
-  commits_30d = 624
-  commits_90d = 1505
-  bus_factor_people = 4
-  contributors_90d = 59
+  commits_30d = 598
+  commits_90d = 1502
+  bus_factor_people = 12
+  contributors_90d = 77
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

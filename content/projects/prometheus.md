@@ -6,7 +6,7 @@ logo = "/images/logos/prometheus.svg"
 description = 'Monitoring and alerting toolkit'
 
 [health]
-  score = 92
+  score = 100
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -16,14 +16,14 @@ description = 'Monitoring and alerting toolkit'
 [links]
   github = "prometheus/prometheus"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 67751
-  forks = 11037
+  updated_at = "2026-11-29"
+  stars = 68017
+  forks = 11061
   contributors = 352
-  commits_30d = 228
-  commits_90d = 885
-  bus_factor_people = 4
-  contributors_90d = 57
+  commits_30d = 172
+  commits_90d = 830
+  bus_factor_people = 5
+  contributors_90d = 61
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

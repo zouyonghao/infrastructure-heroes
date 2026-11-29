@@ -6,24 +6,24 @@ logo = "/images/logos/bind.webp"
 description = 'Most widely used DNS server software'
 
 [health]
-  score = 82
+  score = 65
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "low"
+  bus_factor = "medium"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "isc-projects/bind9"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 794
-  forks = 186
+  updated_at = "2026-11-29"
+  stars = 796
+  forks = 188
   contributors = 60
-  commits_30d = 202
-  commits_90d = 930
-  bus_factor_people = 4
-  contributors_90d = 16
+  commits_30d = 347
+  commits_90d = 1008
+  bus_factor_people = 2
+  contributors_90d = 9
   commits_sample_truncated = true
   contributors_unavailable = false
 [successor]

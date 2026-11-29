@@ -17,14 +17,14 @@ maintainers = ["Rob Pike", "Ken Thompson"]
 [links]
   github = "golang/go"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 140104
-  forks = 20184
-  contributors = 378
-  commits_30d = 787
-  commits_90d = 1636
-  bus_factor_people = 3
-  contributors_90d = 43
+  updated_at = "2026-11-29"
+  stars = 139917
+  forks = 20083
+  contributors = 379
+  commits_30d = 961
+  commits_90d = 1813
+  bus_factor_people = 4
+  contributors_90d = 46
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

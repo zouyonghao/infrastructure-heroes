@@ -6,7 +6,7 @@ logo = "/images/logos/libjpeg-turbo.svg"
 description = 'JPEG image codec with SIMD acceleration'
 
 [health]
-  score = 45
+  score = 43
   funding = "unknown"
   maintenance = "active"
   contributors = "critical"
@@ -16,9 +16,9 @@ description = 'JPEG image codec with SIMD acceleration'
 [links]
   github = "libjpeg-turbo/libjpeg-turbo"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 4471
-  forks = 1214
+  updated_at = "2026-11-29"
+  stars = 4480
+  forks = 1220
   contributors = 44
   commits_30d = 35
   commits_90d = 67

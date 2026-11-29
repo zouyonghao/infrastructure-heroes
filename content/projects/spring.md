@@ -15,14 +15,14 @@ description = 'Java application framework'
 [links]
   github = "spring-projects/spring-framework"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 60328
-  forks = 38796
+  updated_at = "2026-11-29"
+  stars = 60338
+  forks = 38915
   contributors = 362
-  commits_30d = 152
-  commits_90d = 643
+  commits_30d = 151
+  commits_90d = 648
   bus_factor_people = 2
-  contributors_90d = 29
+  contributors_90d = 30
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

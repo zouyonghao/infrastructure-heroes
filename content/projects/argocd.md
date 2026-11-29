@@ -16,14 +16,14 @@ description = 'Declarative GitOps CD for Kubernetes'
 [links]
   github = "argoproj/argo-cd"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 24671
-  forks = 8110
-  contributors = 421
-  commits_30d = 241
-  commits_90d = 713
+  updated_at = "2026-11-29"
+  stars = 24713
+  forks = 8127
+  contributors = 422
+  commits_30d = 240
+  commits_90d = 762
   bus_factor_people = 5
-  contributors_90d = 73
+  contributors_90d = 76
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

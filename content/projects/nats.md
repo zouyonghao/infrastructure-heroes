@@ -16,14 +16,14 @@ description = 'Cloud-native messaging system'
 [links]
   github = "nats-io/nats-server"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 21101
-  forks = 2053
-  contributors = 236
-  commits_30d = 281
-  commits_90d = 786
+  updated_at = "2026-11-29"
+  stars = 21213
+  forks = 2071
+  contributors = 241
+  commits_30d = 239
+  commits_90d = 776
   bus_factor_people = 2
-  contributors_90d = 18
+  contributors_90d = 21
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

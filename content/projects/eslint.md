@@ -17,14 +17,14 @@ maintainers = ["Filipe Fortes"]
 [links]
   github = "eslint/eslint"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 27642
-  forks = 5213
+  updated_at = "2026-11-29"
+  stars = 27662
+  forks = 5218
   contributors = 413
-  commits_30d = 55
-  commits_90d = 151
+  commits_30d = 62
+  commits_90d = 157
   bus_factor_people = 7
-  contributors_90d = 42
+  contributors_90d = 39
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

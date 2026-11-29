@@ -16,14 +16,14 @@ description = 'Analytics and monitoring visualization'
 [links]
   github = "grafana/grafana"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 78032
-  forks = 14997
+  updated_at = "2026-11-29"
+  stars = 78310
+  forks = 15044
   contributors = 373
-  commits_30d = 1578
-  commits_90d = 3962
-  bus_factor_people = 14
-  contributors_90d = 76
+  commits_30d = 1539
+  commits_90d = 4050
+  bus_factor_people = 11
+  contributors_90d = 67
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

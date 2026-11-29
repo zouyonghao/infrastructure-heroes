@@ -6,24 +6,24 @@ logo = "/images/logos/npm.svg"
 description = 'JavaScript package manager'
 
 [health]
-  score = 82
+  score = 90
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "medium"
+  bus_factor = "low"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "npm/cli"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 10273
-  forks = 4999
+  updated_at = "2026-11-29"
+  stars = 10286
+  forks = 5042
   contributors = 418
-  commits_30d = 28
-  commits_90d = 56
-  bus_factor_people = 2
-  contributors_90d = 18
+  commits_30d = 21
+  commits_90d = 46
+  bus_factor_people = 3
+  contributors_90d = 15
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

@@ -6,24 +6,24 @@ logo = "/images/logos/scylladb.svg"
 description = 'High-performance NoSQL database'
 
 [health]
-  score = 74
+  score = 82
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "medium"
+  bus_factor = "low"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "scylladb/scylladb"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 15851
-  forks = 1544
-  contributors = 187
-  commits_30d = 1173
-  commits_90d = 3759
-  bus_factor_people = 2
-  contributors_90d = 25
+  updated_at = "2026-11-29"
+  stars = 15854
+  forks = 1541
+  contributors = 188
+  commits_30d = 1204
+  commits_90d = 3949
+  bus_factor_people = 3
+  contributors_90d = 26
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

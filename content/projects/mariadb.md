@@ -6,7 +6,7 @@ logo = "/images/logos/mariadb.svg"
 description = 'Community-developed MySQL fork'
 
 [health]
-  score = 92
+  score = 100
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -16,14 +16,14 @@ description = 'Community-developed MySQL fork'
 [links]
   github = "MariaDB/server"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 8643
-  forks = 2228
+  updated_at = "2026-11-29"
+  stars = 8668
+  forks = 2244
   contributors = 83
-  commits_30d = 209
-  commits_90d = 646
-  bus_factor_people = 4
-  contributors_90d = 34
+  commits_30d = 310
+  commits_90d = 814
+  bus_factor_people = 5
+  contributors_90d = 40
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

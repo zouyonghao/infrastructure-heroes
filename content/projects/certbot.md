@@ -6,7 +6,7 @@ logo = "/images/logos/certbot.svg"
 description = "ACME client for Let's Encrypt"
 
 [health]
-  score = 82
+  score = 80
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -16,12 +16,12 @@ description = "ACME client for Let's Encrypt"
 [links]
   github = "certbot/certbot"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 33343
-  forks = 3509
-  contributors = 383
-  commits_30d = 23
-  commits_90d = 41
+  updated_at = "2026-11-29"
+  stars = 33350
+  forks = 3510
+  contributors = 384
+  commits_30d = 18
+  commits_90d = 43
   bus_factor_people = 2
   contributors_90d = 12
   commits_sample_truncated = false

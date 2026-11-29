@@ -6,7 +6,7 @@ description = 'The foundation of modern computing infrastructure'
 maintainers = ["Linus Torvalds"]
 
 [health]
-  score = 90
+  score = 82
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -16,14 +16,14 @@ maintainers = ["Linus Torvalds"]
 [links]
   github = "torvalds/linux"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 256343
-  forks = 66679
+  updated_at = "2026-11-29"
+  stars = 257092
+  forks = 66777
   contributors = 0
-  commits_30d = 3968
-  commits_90d = 26782
-  bus_factor_people = 13
-  contributors_90d = 82
+  commits_30d = 3812
+  commits_90d = 26507
+  bus_factor_people = 3
+  contributors_90d = 66
   commits_sample_truncated = true
   contributors_unavailable = true
 +++

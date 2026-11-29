@@ -6,7 +6,7 @@ logo = "/images/logos/glusterfs.webp"
 description = 'Scalable network filesystem'
 
 [health]
-  score = 39
+  score = 42
   funding = "unknown"
   maintenance = "moderate"
   contributors = "declining"
@@ -16,14 +16,14 @@ description = 'Scalable network filesystem'
 [links]
   github = "gluster/glusterfs"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 5269
+  updated_at = "2026-11-29"
+  stars = 5273
   forks = 1110
   contributors = 243
-  commits_30d = 7
-  commits_90d = 32
+  commits_30d = 2
+  commits_90d = 30
   bus_factor_people = 1
-  contributors_90d = 5
+  contributors_90d = 6
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

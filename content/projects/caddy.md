@@ -16,12 +16,12 @@ description = 'Web server with automatic HTTPS'
 [links]
   github = "caddyserver/caddy"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 79373
-  forks = 5296
-  contributors = 451
-  commits_30d = 113
-  commits_90d = 238
+  updated_at = "2026-11-29"
+  stars = 79693
+  forks = 5357
+  contributors = 450
+  commits_30d = 99
+  commits_90d = 230
   bus_factor_people = 5
   contributors_90d = 63
   commits_sample_truncated = true

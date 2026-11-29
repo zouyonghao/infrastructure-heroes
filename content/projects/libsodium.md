@@ -6,7 +6,7 @@ logo = "/images/logos/libsodium.webp"
 description = 'Modern cryptography library'
 
 [health]
-  score = 47
+  score = 45
   funding = "unknown"
   maintenance = "active"
   contributors = "critical"
@@ -16,12 +16,12 @@ description = 'Modern cryptography library'
 [links]
   github = "jedisct1/libsodium"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 14069
-  forks = 1892
-  contributors = 131
-  commits_30d = 51
-  commits_90d = 88
+  updated_at = "2026-11-29"
+  stars = 14086
+  forks = 1894
+  contributors = 130
+  commits_30d = 47
+  commits_90d = 82
   bus_factor_people = 1
   contributors_90d = 4
   commits_sample_truncated = false

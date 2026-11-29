@@ -17,14 +17,14 @@ maintainers = ["Steve Klabnik", "Yehuda Katz", "Graydon Hoare"]
 [links]
   github = "rust-lang/rust"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 122322
-  forks = 16658
+  updated_at = "2026-11-29"
+  stars = 122553
+  forks = 16582
   contributors = 441
-  commits_30d = 3180
-  commits_90d = 9687
+  commits_30d = 3171
+  commits_90d = 9755
   bus_factor_people = 3
-  contributors_90d = 48
+  contributors_90d = 41
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

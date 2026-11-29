@@ -16,12 +16,12 @@ description = 'Java Servlet container'
 [links]
   github = "apache/tomcat"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 8279
-  forks = 5544
+  updated_at = "2026-11-29"
+  stars = 8286
+  forks = 5599
   contributors = 170
-  commits_30d = 736
-  commits_90d = 1608
+  commits_30d = 625
+  commits_90d = 1668
   bus_factor_people = 2
   contributors_90d = 10
   commits_sample_truncated = true

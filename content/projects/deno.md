@@ -7,7 +7,7 @@ description = 'Secure runtime for JavaScript/TypeScript'
 maintainers = ["Ryan Dahl"]
 
 [health]
-  score = 76
+  score = 78
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -17,14 +17,14 @@ maintainers = ["Ryan Dahl"]
 [links]
   github = "denoland/deno"
 [metrics]
-  updated_at = "2026-11-22"
-  stars = 109050
-  forks = 6593
-  contributors = 430
-  commits_30d = 7
-  commits_90d = 110
+  updated_at = "2026-11-29"
+  stars = 109027
+  forks = 6664
+  contributors = 429
+  commits_30d = 10
+  commits_90d = 81
   bus_factor_people = 2
-  contributors_90d = 33
+  contributors_90d = 31
   commits_sample_truncated = false
   contributors_unavailable = false
 +++
