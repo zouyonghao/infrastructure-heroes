@@ -17,15 +17,15 @@ maintainers = ["Rich Harris"]
 [links]
   github = "sveltejs/svelte"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 89943
-  forks = 6003
-  contributors = 411
-  commits_30d = 92
-  commits_90d = 171
+  updated_at = "2026-12-06"
+  stars = 90269
+  forks = 6033
+  contributors = 414
+  commits_30d = 172
+  commits_90d = 246
   bus_factor_people = 5
-  contributors_90d = 49
-  commits_sample_truncated = false
+  contributors_90d = 62
+  commits_sample_truncated = true
   contributors_unavailable = false
 +++
 

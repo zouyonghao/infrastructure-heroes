@@ -16,14 +16,14 @@ description = 'Monitoring and alerting toolkit'
 [links]
   github = "prometheus/prometheus"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 68017
-  forks = 11061
-  contributors = 352
-  commits_30d = 172
-  commits_90d = 830
+  updated_at = "2026-12-06"
+  stars = 68204
+  forks = 11098
+  contributors = 353
+  commits_30d = 213
+  commits_90d = 906
   bus_factor_people = 5
-  contributors_90d = 61
+  contributors_90d = 57
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

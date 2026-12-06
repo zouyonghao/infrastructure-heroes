@@ -6,7 +6,7 @@ logo = "/images/logos/vitess.webp"
 description = 'Database clustering for MySQL'
 
 [health]
-  score = 90
+  score = 92
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -16,14 +16,14 @@ description = 'Database clustering for MySQL'
 [links]
   github = "vitessio/vitess"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 21437
+  updated_at = "2026-12-06"
+  stars = 21445
   forks = 2456
-  contributors = 329
-  commits_30d = 89
-  commits_90d = 334
+  contributors = 330
+  commits_30d = 97
+  commits_90d = 345
   bus_factor_people = 3
-  contributors_90d = 32
+  contributors_90d = 34
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

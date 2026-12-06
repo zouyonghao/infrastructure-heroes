@@ -16,14 +16,14 @@ description = 'Cloud-native DNS server'
 [links]
   github = "coredns/coredns"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 14466
-  forks = 2579
-  contributors = 433
+  updated_at = "2026-12-06"
+  stars = 14488
+  forks = 2582
+  contributors = 434
   commits_30d = 57
-  commits_90d = 214
+  commits_90d = 213
   bus_factor_people = 3
-  contributors_90d = 42
+  contributors_90d = 43
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

@@ -6,7 +6,7 @@ logo = "/images/logos/libpng.svg"
 description = 'Official PNG reference library'
 
 [health]
-  score = 46
+  score = 44
   funding = "unknown"
   maintenance = "moderate"
   contributors = "declining"
@@ -16,9 +16,9 @@ description = 'Official PNG reference library'
 [links]
   github = "glennrp/libpng"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 1684
-  forks = 864
+  updated_at = "2026-12-06"
+  stars = 1688
+  forks = 870
   contributors = 102
   commits_30d = 16
   commits_90d = 41

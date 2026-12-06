@@ -16,14 +16,14 @@ description = 'High-performance NoSQL database'
 [links]
   github = "scylladb/scylladb"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 15854
-  forks = 1541
+  updated_at = "2026-12-06"
+  stars = 15871
+  forks = 1540
   contributors = 188
-  commits_30d = 1204
-  commits_90d = 3949
+  commits_30d = 1349
+  commits_90d = 4049
   bus_factor_people = 3
-  contributors_90d = 26
+  contributors_90d = 29
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

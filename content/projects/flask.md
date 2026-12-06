@@ -7,9 +7,9 @@ description = 'Lightweight Python web framework'
 maintainers = ["Armin Ronacher"]
 
 [health]
-  score = 29
+  score = 21
   funding = "unknown"
-  maintenance = "moderate"
+  maintenance = "inactive"
   contributors = "critical"
   bus_factor = "high"
   methodology_version = "2.1"
@@ -17,11 +17,11 @@ maintainers = ["Armin Ronacher"]
 [links]
   github = "pallets/flask"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 75268
-  forks = 17304
+  updated_at = "2026-12-06"
+  stars = 74745
+  forks = 17339
   contributors = 398
-  commits_30d = 4
+  commits_30d = 0
   commits_90d = 10
   bus_factor_people = 1
   contributors_90d = 1

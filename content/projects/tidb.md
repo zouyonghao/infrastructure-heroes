@@ -16,14 +16,14 @@ description = 'Distributed NewSQL database'
 [links]
   github = "pingcap/tidb"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 40787
-  forks = 6317
+  updated_at = "2026-12-06"
+  stars = 40806
+  forks = 6326
   contributors = 392
-  commits_30d = 267
-  commits_90d = 557
+  commits_30d = 269
+  commits_90d = 587
   bus_factor_people = 4
-  contributors_90d = 35
+  contributors_90d = 38
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

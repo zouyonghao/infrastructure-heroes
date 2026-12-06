@@ -6,7 +6,7 @@ logo = "/images/logos/actions-runner.svg"
 description = 'Self-hosted runner for GitHub Actions'
 
 [health]
-  score = 56
+  score = 61
   funding = "unknown"
   maintenance = "active"
   contributors = "declining"
@@ -16,14 +16,14 @@ description = 'Self-hosted runner for GitHub Actions'
 [links]
   github = "actions/runner"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 6430
-  forks = 1514
-  contributors = 168
-  commits_30d = 33
-  commits_90d = 94
+  updated_at = "2026-12-06"
+  stars = 6444
+  forks = 1517
+  contributors = 169
+  commits_30d = 37
+  commits_90d = 102
   bus_factor_people = 1
-  contributors_90d = 6
+  contributors_90d = 8
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

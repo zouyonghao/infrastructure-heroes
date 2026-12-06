@@ -6,24 +6,24 @@ logo = "/images/logos/haproxy.svg"
 description = 'High-performance load balancer'
 
 [health]
-  score = 82
+  score = 74
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "low"
+  bus_factor = "medium"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "haproxy/haproxy"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 7025
-  forks = 991
+  updated_at = "2026-12-06"
+  stars = 7051
+  forks = 993
   contributors = 304
-  commits_30d = 519
-  commits_90d = 1273
-  bus_factor_people = 3
-  contributors_90d = 14
+  commits_30d = 520
+  commits_90d = 1327
+  bus_factor_people = 2
+  contributors_90d = 16
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

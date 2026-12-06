@@ -7,7 +7,7 @@ description = 'High-performance web server and reverse proxy'
 maintainers = ["Igor Sysoev"]
 
 [health]
-  score = 92
+  score = 88
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -17,14 +17,14 @@ maintainers = ["Igor Sysoev"]
 [links]
   github = "nginx/nginx"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 33790
-  forks = 8539
+  updated_at = "2026-12-06"
+  stars = 34425
+  forks = 8742
   contributors = 122
-  commits_30d = 51
-  commits_90d = 124
+  commits_30d = 41
+  commits_90d = 118
   bus_factor_people = 3
-  contributors_90d = 27
+  contributors_90d = 25
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

@@ -6,24 +6,24 @@ logo = "/images/logos/homebrew.svg"
 description = 'Package manager for macOS and Linux'
 
 [health]
-  score = 77
+  score = 84
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "high"
+  bus_factor = "medium"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "Homebrew/brew"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 50472
-  forks = 11459
+  updated_at = "2026-12-06"
+  stars = 50521
+  forks = 11467
   contributors = 376
-  commits_30d = 869
-  commits_90d = 2091
-  bus_factor_people = 1
-  contributors_90d = 19
+  commits_30d = 824
+  commits_90d = 1945
+  bus_factor_people = 2
+  contributors_90d = 23
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

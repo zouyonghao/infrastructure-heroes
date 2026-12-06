@@ -6,24 +6,24 @@ logo = "/images/logos/cockroachdb.svg"
 description = 'Distributed SQL database'
 
 [health]
-  score = 28
+  score = 43
   funding = "unknown"
   maintenance = "moderate"
   contributors = "critical"
-  bus_factor = "high"
+  bus_factor = "medium"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "cockroachdb/cockroach"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 32643
-  forks = 4174
+  updated_at = "2026-12-06"
+  stars = 32658
+  forks = 4184
   contributors = 306
-  commits_30d = 0
-  commits_90d = 11
-  bus_factor_people = 1
-  contributors_90d = 3
+  commits_30d = 2
+  commits_90d = 13
+  bus_factor_people = 2
+  contributors_90d = 4
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

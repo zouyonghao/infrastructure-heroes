@@ -16,14 +16,14 @@ description = 'Service mesh for Kubernetes'
 [links]
   github = "istio/istio"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 38543
+  updated_at = "2026-12-06"
+  stars = 38564
   forks = 8466
-  contributors = 364
-  commits_30d = 140
-  commits_90d = 422
+  contributors = 365
+  commits_30d = 151
+  commits_90d = 444
   bus_factor_people = 4
-  contributors_90d = 65
+  contributors_90d = 58
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

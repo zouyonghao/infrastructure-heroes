@@ -6,7 +6,7 @@ logo = "/images/logos/mysql.svg"
 description = 'Popular relational database'
 
 [health]
-  score = 78
+  score = 74
   funding = "unknown"
   maintenance = "moderate"
   contributors = "healthy"
@@ -16,12 +16,12 @@ description = 'Popular relational database'
 [links]
   github = "mysql/mysql-server"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 12535
-  forks = 4442
+  updated_at = "2026-12-06"
+  stars = 12541
+  forks = 4444
   contributors = 128
-  commits_30d = 13
-  commits_90d = 396
+  commits_30d = 4
+  commits_90d = 342
   bus_factor_people = 4
   contributors_90d = 25
   commits_sample_truncated = true

@@ -17,14 +17,14 @@ maintainers = ["Tobias Koppers"]
 [links]
   github = "webpack/webpack"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 66021
-  forks = 9668
+  updated_at = "2026-12-06"
+  stars = 66036
+  forks = 9672
   contributors = 391
-  commits_30d = 521
-  commits_90d = 1433
+  commits_30d = 564
+  commits_90d = 1528
   bus_factor_people = 1
-  contributors_90d = 12
+  contributors_90d = 13
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

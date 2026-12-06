@@ -17,14 +17,14 @@ maintainers = ["Guido van Rossum"]
 [links]
   github = "python/cpython"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 78405
-  forks = 36473
+  updated_at = "2026-12-06"
+  stars = 78018
+  forks = 36516
   contributors = 356
-  commits_30d = 516
-  commits_90d = 1609
-  bus_factor_people = 9
-  contributors_90d = 77
+  commits_30d = 463
+  commits_90d = 1628
+  bus_factor_people = 11
+  contributors_90d = 84
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

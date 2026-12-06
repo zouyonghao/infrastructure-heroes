@@ -16,9 +16,9 @@ maintainers = ["Carlos O'Donell"]
 [links]
   github = "bminor/glibc"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 1890
-  forks = 492
+  updated_at = "2026-12-06"
+  stars = 1888
+  forks = 493
   contributors = 282
   commits_30d = 0
   commits_90d = 0

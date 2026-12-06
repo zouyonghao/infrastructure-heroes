@@ -17,14 +17,14 @@ maintainers = ["Linus Torvalds", "Junio C Hamano"]
 [links]
   github = "git/git"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 64547
-  forks = 28716
+  updated_at = "2026-12-06"
+  stars = 64648
+  forks = 28732
   contributors = 426
-  commits_30d = 259
-  commits_90d = 1000
+  commits_30d = 190
+  commits_90d = 984
   bus_factor_people = 1
-  contributors_90d = 25
+  contributors_90d = 28
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

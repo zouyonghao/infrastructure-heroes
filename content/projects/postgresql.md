@@ -16,14 +16,14 @@ description = "The world's most advanced open source relational database"
 [links]
   github = "postgres/postgres"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 22989
-  forks = 6086
+  updated_at = "2026-12-06"
+  stars = 23099
+  forks = 6094
   contributors = 42
-  commits_30d = 373
-  commits_90d = 940
-  bus_factor_people = 6
-  contributors_90d = 21
+  commits_30d = 354
+  commits_90d = 948
+  bus_factor_people = 5
+  contributors_90d = 24
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

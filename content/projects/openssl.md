@@ -6,7 +6,7 @@ logo = "/images/logos/openssl.svg"
 description = 'Cryptography and SSL/TLS Toolkit'
 
 [health]
-  score = 98
+  score = 100
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -16,14 +16,14 @@ description = 'Cryptography and SSL/TLS Toolkit'
 [links]
   github = "openssl/openssl"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 31571
-  forks = 11656
-  contributors = 361
-  commits_30d = 313
-  commits_90d = 950
-  bus_factor_people = 10
-  contributors_90d = 62
+  updated_at = "2026-12-06"
+  stars = 31645
+  forks = 11681
+  contributors = 365
+  commits_30d = 303
+  commits_90d = 890
+  bus_factor_people = 9
+  contributors_90d = 60
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

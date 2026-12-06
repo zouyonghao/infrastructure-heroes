@@ -17,12 +17,12 @@ maintainers = ["Salvatore Sanfilippo"]
 [links]
   github = "redis/redis"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 77751
-  forks = 24974
+  updated_at = "2026-12-06"
+  stars = 77993
+  forks = 24991
   contributors = 381
-  commits_30d = 87
-  commits_90d = 209
+  commits_30d = 85
+  commits_90d = 220
   bus_factor_people = 9
   contributors_90d = 58
   commits_sample_truncated = true

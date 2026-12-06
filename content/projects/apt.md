@@ -16,10 +16,10 @@ description = 'Debian/Ubuntu package management'
 [links]
   github = "Debian/apt"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 643
+  updated_at = "2026-12-06"
+  stars = 644
   forks = 220
-  contributors = 200
+  contributors = 199
   commits_30d = 0
   commits_90d = 0
   bus_factor_people = 0

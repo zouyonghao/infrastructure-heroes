@@ -17,12 +17,12 @@ maintainers = ["Mitchell Hashimoto"]
 [links]
   github = "hashicorp/terraform"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 50393
-  forks = 10596
+  updated_at = "2026-12-06"
+  stars = 50509
+  forks = 10610
   contributors = 350
-  commits_30d = 86
-  commits_90d = 358
+  commits_30d = 63
+  commits_90d = 330
   bus_factor_people = 1
   contributors_90d = 16
   commits_sample_truncated = true

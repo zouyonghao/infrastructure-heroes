@@ -17,14 +17,14 @@ maintainers = ["Daniel Stenberg"]
 [links]
   github = "curl/curl"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 43733
-  forks = 7529
+  updated_at = "2026-12-06"
+  stars = 43841
+  forks = 7576
   contributors = 411
-  commits_30d = 308
-  commits_90d = 1047
+  commits_30d = 346
+  commits_90d = 1040
   bus_factor_people = 3
-  contributors_90d = 41
+  contributors_90d = 45
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

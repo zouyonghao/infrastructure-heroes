@@ -5,23 +5,23 @@ logo = "/images/logos/cassandra.svg"
 description = 'Distributed NoSQL database'
 
 [health]
-  score = 74
+  score = 82
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "medium"
+  bus_factor = "low"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "apache/cassandra"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 10167
-  forks = 4055
+  updated_at = "2026-12-06"
+  stars = 10184
+  forks = 4058
   contributors = 270
-  commits_30d = 156
-  commits_90d = 426
-  bus_factor_people = 2
+  commits_30d = 136
+  commits_90d = 418
+  bus_factor_people = 3
   contributors_90d = 27
   commits_sample_truncated = true
   contributors_unavailable = false

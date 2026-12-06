@@ -16,12 +16,12 @@ description = 'Server-side data processing pipeline'
 [links]
   github = "elastic/logstash"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 14983
-  forks = 3496
+  updated_at = "2026-12-06"
+  stars = 14990
+  forks = 3497
   contributors = 344
-  commits_30d = 33
-  commits_90d = 86
+  commits_30d = 30
+  commits_90d = 88
   bus_factor_people = 3
   contributors_90d = 20
   commits_sample_truncated = false

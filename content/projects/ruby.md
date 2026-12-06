@@ -7,7 +7,7 @@ description = 'Dynamic programming language'
 maintainers = ["Aaron Patterson", "Yukihiro Matsumoto"]
 
 [health]
-  score = 92
+  score = 100
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -17,14 +17,14 @@ maintainers = ["Aaron Patterson", "Yukihiro Matsumoto"]
 [links]
   github = "ruby/ruby"
 [metrics]
-  updated_at = "2026-11-29"
-  stars = 23875
-  forks = 5704
+  updated_at = "2026-12-06"
+  stars = 23899
+  forks = 5719
   contributors = 362
-  commits_30d = 1257
-  commits_90d = 3224
-  bus_factor_people = 3
-  contributors_90d = 35
+  commits_30d = 1435
+  commits_90d = 3427
+  bus_factor_people = 5
+  contributors_90d = 31
   commits_sample_truncated = true
   contributors_unavailable = false
 +++
