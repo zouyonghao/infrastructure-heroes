@@ -7,7 +7,7 @@ description = 'Massively used compression library'
 maintainers = ["Mark Adler"]
 
 [health]
-  score = 71
+  score = 73
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -17,12 +17,12 @@ maintainers = ["Mark Adler"]
 [links]
   github = "madler/zlib"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 7336
-  forks = 2933
+  updated_at = "2026-12-13"
+  stars = 7384
+  forks = 2948
   contributors = 105
-  commits_30d = 27
-  commits_90d = 142
+  commits_30d = 49
+  commits_90d = 165
   bus_factor_people = 1
   contributors_90d = 32
   commits_sample_truncated = false

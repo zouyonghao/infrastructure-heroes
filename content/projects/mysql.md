@@ -16,12 +16,12 @@ description = 'Popular relational database'
 [links]
   github = "mysql/mysql-server"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 12541
-  forks = 4444
-  contributors = 128
-  commits_30d = 4
-  commits_90d = 342
+  updated_at = "2026-12-13"
+  stars = 12543
+  forks = 4450
+  contributors = 129
+  commits_30d = 2
+  commits_90d = 221
   bus_factor_people = 4
   contributors_90d = 25
   commits_sample_truncated = true

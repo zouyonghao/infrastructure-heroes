@@ -6,7 +6,7 @@ logo = "/images/logos/django.svg"
 description = 'Python web framework'
 
 [health]
-  score = 82
+  score = 90
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -16,14 +16,14 @@ description = 'Python web framework'
 [links]
   github = "django/django"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 91283
-  forks = 35023
+  updated_at = "2026-12-13"
+  stars = 91310
+  forks = 34887
   contributors = 395
-  commits_30d = 68
-  commits_90d = 254
-  bus_factor_people = 4
-  contributors_90d = 64
+  commits_30d = 82
+  commits_90d = 274
+  bus_factor_people = 5
+  contributors_90d = 72
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

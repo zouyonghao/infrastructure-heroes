@@ -16,12 +16,12 @@ description = 'Message broker software'
 [links]
   github = "rabbitmq/rabbitmq-server"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 14002
-  forks = 4038
-  contributors = 285
-  commits_30d = 375
-  commits_90d = 1309
+  updated_at = "2026-12-13"
+  stars = 14005
+  forks = 4040
+  contributors = 286
+  commits_30d = 394
+  commits_90d = 1231
   bus_factor_people = 1
   contributors_90d = 10
   commits_sample_truncated = true

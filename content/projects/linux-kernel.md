@@ -16,14 +16,14 @@ maintainers = ["Linus Torvalds"]
 [links]
   github = "torvalds/linux"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 257283
-  forks = 67102
+  updated_at = "2026-12-13"
+  stars = 257822
+  forks = 66903
   contributors = 0
-  commits_30d = 3211
-  commits_90d = 24522
-  bus_factor_people = 14
-  contributors_90d = 94
+  commits_30d = 2932
+  commits_90d = 22529
+  bus_factor_people = 12
+  contributors_90d = 88
   commits_sample_truncated = true
   contributors_unavailable = true
 +++

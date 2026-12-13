@@ -16,14 +16,14 @@ description = 'Community-developed MySQL fork'
 [links]
   github = "MariaDB/server"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 8710
-  forks = 2252
-  contributors = 83
-  commits_30d = 165
-  commits_90d = 799
-  bus_factor_people = 5
-  contributors_90d = 40
+  updated_at = "2026-12-13"
+  stars = 8757
+  forks = 2265
+  contributors = 84
+  commits_30d = 189
+  commits_90d = 863
+  bus_factor_people = 6
+  contributors_90d = 50
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

@@ -7,7 +7,7 @@ description = 'Node.js web application framework'
 maintainers = ["TJ Holowaychuk"]
 
 [health]
-  score = 78
+  score = 76
   funding = "unknown"
   maintenance = "moderate"
   contributors = "healthy"
@@ -17,14 +17,14 @@ maintainers = ["TJ Holowaychuk"]
 [links]
   github = "expressjs/express"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 69850
-  forks = 26012
+  updated_at = "2026-12-13"
+  stars = 69708
+  forks = 26142
   contributors = 333
   commits_30d = 0
-  commits_90d = 23
-  bus_factor_people = 3
-  contributors_90d = 14
+  commits_90d = 17
+  bus_factor_people = 4
+  contributors_90d = 12
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

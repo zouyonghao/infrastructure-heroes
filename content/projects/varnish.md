@@ -16,9 +16,9 @@ description = 'HTTP accelerator and reverse proxy'
 [links]
   github = "varnishcache/varnish-cache"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 4037
-  forks = 391
+  updated_at = "2026-12-13"
+  stars = 4034
+  forks = 392
   contributors = 100
   commits_30d = 0
   commits_90d = 0

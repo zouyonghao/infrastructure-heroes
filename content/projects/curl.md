@@ -7,7 +7,7 @@ description = 'Command line tool and library for transferring data with URLs'
 maintainers = ["Daniel Stenberg"]
 
 [health]
-  score = 90
+  score = 92
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -17,14 +17,14 @@ maintainers = ["Daniel Stenberg"]
 [links]
   github = "curl/curl"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 43841
-  forks = 7576
-  contributors = 411
-  commits_30d = 346
-  commits_90d = 1040
+  updated_at = "2026-12-13"
+  stars = 43812
+  forks = 7577
+  contributors = 412
+  commits_30d = 370
+  commits_90d = 1071
   bus_factor_people = 3
-  contributors_90d = 45
+  contributors_90d = 48
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

@@ -16,9 +16,9 @@ description = 'Distributed SQL database'
 [links]
   github = "cockroachdb/cockroach"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 32658
-  forks = 4184
+  updated_at = "2026-12-13"
+  stars = 32673
+  forks = 4187
   contributors = 306
   commits_30d = 2
   commits_90d = 13

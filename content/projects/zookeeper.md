@@ -16,12 +16,12 @@ description = 'Distributed coordination service'
 [links]
   github = "apache/zookeeper"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 12841
-  forks = 7332
+  updated_at = "2026-12-13"
+  stars = 12845
+  forks = 7330
   contributors = 266
-  commits_30d = 15
-  commits_90d = 49
+  commits_30d = 10
+  commits_90d = 47
   bus_factor_people = 2
   contributors_90d = 18
   commits_sample_truncated = false

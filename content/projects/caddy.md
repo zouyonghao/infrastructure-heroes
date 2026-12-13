@@ -6,7 +6,7 @@ logo = "/images/logos/caddy.svg"
 description = 'Web server with automatic HTTPS'
 
 [health]
-  score = 98
+  score = 90
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -16,12 +16,12 @@ description = 'Web server with automatic HTTPS'
 [links]
   github = "caddyserver/caddy"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 80022
-  forks = 5408
+  updated_at = "2026-12-13"
+  stars = 80147
+  forks = 5426
   contributors = 450
-  commits_30d = 54
-  commits_90d = 219
+  commits_30d = 6
+  commits_90d = 212
   bus_factor_people = 5
   contributors_90d = 63
   commits_sample_truncated = true

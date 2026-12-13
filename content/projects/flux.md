@@ -6,7 +6,7 @@ logo = "/images/logos/flux.webp"
 description = 'GitOps tool for Kubernetes'
 
 [health]
-  score = 82
+  score = 84
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -16,15 +16,15 @@ description = 'GitOps tool for Kubernetes'
 [links]
   github = "fluxcd/flux2"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 8579
-  forks = 837
-  contributors = 212
-  commits_30d = 41
-  commits_90d = 181
+  updated_at = "2026-12-13"
+  stars = 8796
+  forks = 852
+  contributors = 214
+  commits_30d = 68
+  commits_90d = 213
   bus_factor_people = 2
   contributors_90d = 27
-  commits_sample_truncated = false
+  commits_sample_truncated = true
   contributors_unavailable = false
 +++
 

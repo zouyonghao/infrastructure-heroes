@@ -17,12 +17,12 @@ maintainers = ["Armin Ronacher"]
 [links]
   github = "pallets/flask"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 74745
-  forks = 17339
+  updated_at = "2026-12-13"
+  stars = 74616
+  forks = 17347
   contributors = 398
   commits_30d = 0
-  commits_90d = 10
+  commits_90d = 9
   bus_factor_people = 1
   contributors_90d = 1
   commits_sample_truncated = false

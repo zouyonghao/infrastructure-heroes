@@ -17,12 +17,12 @@ maintainers = ["Sebastian Ramirez"]
 [links]
   github = "fastapi/fastapi"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 105278
-  forks = 10418
+  updated_at = "2026-12-13"
+  stars = 105358
+  forks = 10386
   contributors = 457
-  commits_30d = 195
-  commits_90d = 479
+  commits_30d = 143
+  commits_90d = 490
   bus_factor_people = 2
   contributors_90d = 5
   commits_sample_truncated = true

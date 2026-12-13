@@ -17,14 +17,14 @@ maintainers = ["Yehuda Katz"]
 [links]
   github = "rust-lang/cargo"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 15870
-  forks = 3304
-  contributors = 416
-  commits_30d = 411
-  commits_90d = 858
+  updated_at = "2026-12-13"
+  stars = 15909
+  forks = 3292
+  contributors = 415
+  commits_30d = 371
+  commits_90d = 933
   bus_factor_people = 2
-  contributors_90d = 11
+  contributors_90d = 21
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

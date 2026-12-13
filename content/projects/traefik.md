@@ -16,14 +16,14 @@ description = 'Cloud-native application proxy'
 [links]
   github = "traefik/traefik"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 65998
-  forks = 6344
+  updated_at = "2026-12-13"
+  stars = 66034
+  forks = 6352
   contributors = 415
-  commits_30d = 91
-  commits_90d = 291
-  bus_factor_people = 4
-  contributors_90d = 54
+  commits_30d = 75
+  commits_90d = 286
+  bus_factor_people = 3
+  contributors_90d = 51
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

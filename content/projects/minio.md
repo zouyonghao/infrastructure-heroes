@@ -16,10 +16,10 @@ description = 'High-performance object storage'
 [links]
   github = "minio/minio"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 61310
-  forks = 8405
-  contributors = 408
+  updated_at = "2026-12-13"
+  stars = 61210
+  forks = 8414
+  contributors = 407
   commits_30d = 0
   commits_90d = 0
   bus_factor_people = 0

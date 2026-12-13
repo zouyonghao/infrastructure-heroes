@@ -16,14 +16,14 @@ description = 'Unified analytics engine'
 [links]
   github = "apache/spark"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 44735
-  forks = 29559
+  updated_at = "2026-12-13"
+  stars = 44778
+  forks = 29564
   contributors = 330
-  commits_30d = 572
-  commits_90d = 1520
-  bus_factor_people = 13
-  contributors_90d = 80
+  commits_30d = 577
+  commits_90d = 1555
+  bus_factor_people = 6
+  contributors_90d = 62
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

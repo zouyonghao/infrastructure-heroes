@@ -6,9 +6,9 @@ logo = "/images/logos/pip.svg"
 description = 'Python package installer'
 
 [health]
-  score = 61
+  score = 65
   funding = "unknown"
-  maintenance = "moderate"
+  maintenance = "active"
   contributors = "healthy"
   bus_factor = "high"
   methodology_version = "2.1"
@@ -16,14 +16,14 @@ description = 'Python package installer'
 [links]
   github = "pypa/pip"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 10342
-  forks = 3494
+  updated_at = "2026-12-13"
+  stars = 10350
+  forks = 3505
   contributors = 396
-  commits_30d = 6
-  commits_90d = 164
+  commits_30d = 20
+  commits_90d = 176
   bus_factor_people = 1
-  contributors_90d = 13
+  contributors_90d = 12
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

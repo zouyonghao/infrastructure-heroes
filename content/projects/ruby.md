@@ -17,14 +17,14 @@ maintainers = ["Aaron Patterson", "Yukihiro Matsumoto"]
 [links]
   github = "ruby/ruby"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 23899
-  forks = 5719
-  contributors = 362
-  commits_30d = 1435
-  commits_90d = 3427
-  bus_factor_people = 5
-  contributors_90d = 31
+  updated_at = "2026-12-13"
+  stars = 23900
+  forks = 5729
+  contributors = 363
+  commits_30d = 1571
+  commits_90d = 3520
+  bus_factor_people = 6
+  contributors_90d = 40
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

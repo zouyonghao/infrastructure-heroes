@@ -7,24 +7,24 @@ description = 'Fast JavaScript runtime and toolkit'
 maintainers = ["Jarred Sumner"]
 
 [health]
-  score = 60
+  score = 64
   funding = "unknown"
   maintenance = "active"
   contributors = "declining"
-  bus_factor = "high"
+  bus_factor = "medium"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "oven-sh/bun"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 97265
-  forks = 5243
+  updated_at = "2026-12-13"
+  stars = 97347
+  forks = 5220
   contributors = 448
-  commits_30d = 391
-  commits_90d = 1137
-  bus_factor_people = 1
-  contributors_90d = 6
+  commits_30d = 507
+  commits_90d = 1154
+  bus_factor_people = 2
+  contributors_90d = 5
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

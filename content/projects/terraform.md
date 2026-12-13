@@ -7,7 +7,7 @@ description = 'Infrastructure as code software tool'
 maintainers = ["Mitchell Hashimoto"]
 
 [health]
-  score = 77
+  score = 75
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -17,14 +17,14 @@ maintainers = ["Mitchell Hashimoto"]
 [links]
   github = "hashicorp/terraform"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 50509
-  forks = 10610
+  updated_at = "2026-12-13"
+  stars = 50484
+  forks = 10578
   contributors = 350
-  commits_30d = 63
-  commits_90d = 330
+  commits_30d = 31
+  commits_90d = 304
   bus_factor_people = 1
-  contributors_90d = 16
+  contributors_90d = 17
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

@@ -17,12 +17,12 @@ maintainers = ["Misko Hevery", "John Papa"]
 [links]
   github = "angular/angular"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 101742
-  forks = 28059
+  updated_at = "2026-12-13"
+  stars = 101560
+  forks = 27902
   contributors = 372
-  commits_30d = 341
-  commits_90d = 1221
+  commits_30d = 238
+  commits_90d = 1184
   bus_factor_people = 4
   contributors_90d = 42
   commits_sample_truncated = true

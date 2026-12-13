@@ -17,14 +17,14 @@ maintainers = ["Ryan Dahl", "Matteo Collina"]
 [links]
   github = "nodejs/node"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 123595
-  forks = 37952
+  updated_at = "2026-12-13"
+  stars = 123658
+  forks = 37879
   contributors = 418
-  commits_30d = 584
-  commits_90d = 1662
-  bus_factor_people = 8
-  contributors_90d = 56
+  commits_30d = 629
+  commits_90d = 1649
+  bus_factor_people = 5
+  contributors_90d = 54
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

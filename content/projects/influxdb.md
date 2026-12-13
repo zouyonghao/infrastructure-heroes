@@ -16,9 +16,9 @@ description = 'Time series database'
 [links]
   github = "influxdata/influxdb"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 31849
-  forks = 3771
+  updated_at = "2026-12-13"
+  stars = 31862
+  forks = 3772
   contributors = 314
   commits_30d = 0
   commits_90d = 2

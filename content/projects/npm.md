@@ -6,7 +6,7 @@ logo = "/images/logos/npm.svg"
 description = 'JavaScript package manager'
 
 [health]
-  score = 88
+  score = 86
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -16,14 +16,14 @@ description = 'JavaScript package manager'
 [links]
   github = "npm/cli"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 10302
-  forks = 5073
+  updated_at = "2026-12-13"
+  stars = 10310
+  forks = 5093
   contributors = 418
-  commits_30d = 18
-  commits_90d = 48
+  commits_30d = 9
+  commits_90d = 51
   bus_factor_people = 3
-  contributors_90d = 15
+  contributors_90d = 16
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

@@ -7,24 +7,24 @@ description = 'Container orchestration platform'
 maintainers = ["Jessie Frazelle", "Kelsey Hightower"]
 
 [health]
-  score = 92
+  score = 84
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "low"
+  bus_factor = "medium"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "kubernetes/kubernetes"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 128950
-  forks = 45057
-  contributors = 352
-  commits_30d = 847
-  commits_90d = 3155
-  bus_factor_people = 3
-  contributors_90d = 38
+  updated_at = "2026-12-13"
+  stars = 128890
+  forks = 44955
+  contributors = 351
+  commits_30d = 507
+  commits_90d = 2934
+  bus_factor_people = 2
+  contributors_90d = 31
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

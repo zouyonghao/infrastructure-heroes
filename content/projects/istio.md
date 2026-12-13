@@ -6,7 +6,7 @@ logo = "/images/logos/istio.svg"
 description = 'Service mesh for Kubernetes'
 
 [health]
-  score = 92
+  score = 100
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -16,14 +16,14 @@ description = 'Service mesh for Kubernetes'
 [links]
   github = "istio/istio"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 38564
-  forks = 8466
+  updated_at = "2026-12-13"
+  stars = 38587
+  forks = 8483
   contributors = 365
-  commits_30d = 151
-  commits_90d = 444
-  bus_factor_people = 4
-  contributors_90d = 58
+  commits_30d = 159
+  commits_90d = 449
+  bus_factor_people = 5
+  contributors_90d = 62
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

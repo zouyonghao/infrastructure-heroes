@@ -16,14 +16,14 @@ description = 'Column-oriented OLAP database'
 [links]
   github = "ClickHouse/ClickHouse"
 [metrics]
-  updated_at = "2026-12-06"
-  stars = 51391
-  forks = 9382
-  contributors = 310
-  commits_30d = 15512
-  commits_90d = 48981
+  updated_at = "2026-12-13"
+  stars = 51540
+  forks = 9430
+  contributors = 308
+  commits_30d = 18092
+  commits_90d = 51425
   bus_factor_people = 1
-  contributors_90d = 13
+  contributors_90d = 14
   commits_sample_truncated = true
   contributors_unavailable = false
 +++
