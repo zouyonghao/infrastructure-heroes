@@ -16,15 +16,15 @@ description = 'Popular relational database'
 [links]
   github = "mysql/mysql-server"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 12543
-  forks = 4450
+  updated_at = "2026-12-20"
+  stars = 12547
+  forks = 4452
   contributors = 129
   commits_30d = 2
-  commits_90d = 221
-  bus_factor_people = 4
-  contributors_90d = 25
-  commits_sample_truncated = true
+  commits_90d = 29
+  bus_factor_people = 3
+  contributors_90d = 14
+  commits_sample_truncated = false
   contributors_unavailable = false
 [successor]
   project = "MariaDB"

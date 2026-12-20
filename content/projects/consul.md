@@ -17,14 +17,14 @@ maintainers = ["Mitchell Hashimoto"]
 [links]
   github = "hashicorp/consul"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 30153
-  forks = 4638
+  updated_at = "2026-12-20"
+  stars = 30161
+  forks = 4643
   contributors = 348
-  commits_30d = 32
-  commits_90d = 89
+  commits_30d = 27
+  commits_90d = 85
   bus_factor_people = 6
-  contributors_90d = 22
+  contributors_90d = 21
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

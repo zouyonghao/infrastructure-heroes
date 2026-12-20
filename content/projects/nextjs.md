@@ -17,14 +17,14 @@ maintainers = ["Guillermo Rauch"]
 [links]
   github = "vercel/next.js"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 144014
-  forks = 32555
+  updated_at = "2026-12-20"
+  stars = 144073
+  forks = 32191
   contributors = 420
-  commits_30d = 558
-  commits_90d = 1722
-  bus_factor_people = 4
-  contributors_90d = 23
+  commits_30d = 584
+  commits_90d = 1795
+  bus_factor_people = 3
+  contributors_90d = 21
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

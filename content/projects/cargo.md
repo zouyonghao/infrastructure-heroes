@@ -7,24 +7,24 @@ description = 'Rust package manager and build tool'
 maintainers = ["Yehuda Katz"]
 
 [health]
-  score = 74
+  score = 82
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "medium"
+  bus_factor = "low"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "rust-lang/cargo"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 15909
-  forks = 3292
-  contributors = 415
-  commits_30d = 371
-  commits_90d = 933
-  bus_factor_people = 2
-  contributors_90d = 21
+  updated_at = "2026-12-20"
+  stars = 15945
+  forks = 3311
+  contributors = 414
+  commits_30d = 359
+  commits_90d = 990
+  bus_factor_people = 3
+  contributors_90d = 22
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

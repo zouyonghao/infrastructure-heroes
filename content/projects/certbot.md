@@ -16,14 +16,14 @@ description = "ACME client for Let's Encrypt"
 [links]
   github = "certbot/certbot"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 33384
+  updated_at = "2026-12-20"
+  stars = 33391
   forks = 3511
-  contributors = 384
-  commits_30d = 26
-  commits_90d = 55
+  contributors = 385
+  commits_30d = 37
+  commits_90d = 69
   bus_factor_people = 2
-  contributors_90d = 18
+  contributors_90d = 19
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

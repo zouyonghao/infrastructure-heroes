@@ -6,7 +6,7 @@ logo = "/images/logos/tidb.svg"
 description = 'Distributed NewSQL database'
 
 [health]
-  score = 86
+  score = 94
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -16,14 +16,14 @@ description = 'Distributed NewSQL database'
 [links]
   github = "pingcap/tidb"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 40831
-  forks = 6330
+  updated_at = "2026-12-20"
+  stars = 40845
+  forks = 6348
   contributors = 392
-  commits_30d = 254
+  commits_30d = 234
   commits_90d = 598
-  bus_factor_people = 4
-  contributors_90d = 39
+  bus_factor_people = 5
+  contributors_90d = 43
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

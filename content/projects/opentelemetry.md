@@ -16,14 +16,14 @@ description = 'Observability framework'
 [links]
   github = "open-telemetry/opentelemetry-collector"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 7867
-  forks = 2404
+  updated_at = "2026-12-20"
+  stars = 7896
+  forks = 2426
   contributors = 408
-  commits_30d = 156
-  commits_90d = 411
+  commits_30d = 169
+  commits_90d = 436
   bus_factor_people = 3
-  contributors_90d = 50
+  contributors_90d = 49
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

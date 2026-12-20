@@ -16,14 +16,14 @@ description = 'Distributed storage system'
 [links]
   github = "ceph/ceph"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 17323
-  forks = 6621
-  contributors = 288
-  commits_30d = 1271
-  commits_90d = 3914
-  bus_factor_people = 6
-  contributors_90d = 45
+  updated_at = "2026-12-20"
+  stars = 17339
+  forks = 6634
+  contributors = 289
+  commits_30d = 1448
+  commits_90d = 4194
+  bus_factor_people = 5
+  contributors_90d = 31
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

@@ -16,12 +16,12 @@ description = 'Distributed memory caching system'
 [links]
   github = "memcached/memcached"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 14325
-  forks = 3343
+  updated_at = "2026-12-20"
+  stars = 14333
+  forks = 3344
   contributors = 203
-  commits_30d = 50
-  commits_90d = 55
+  commits_30d = 51
+  commits_90d = 54
   bus_factor_people = 1
   contributors_90d = 9
   commits_sample_truncated = false

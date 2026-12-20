@@ -16,14 +16,14 @@ description = 'Python web framework'
 [links]
   github = "django/django"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 91310
-  forks = 34887
+  updated_at = "2026-12-20"
+  stars = 90243
+  forks = 34496
   contributors = 395
-  commits_30d = 82
-  commits_90d = 274
-  bus_factor_people = 5
-  contributors_90d = 72
+  commits_30d = 79
+  commits_90d = 261
+  bus_factor_people = 6
+  contributors_90d = 75
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

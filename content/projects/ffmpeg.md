@@ -7,24 +7,24 @@ description = 'Complete multimedia framework'
 maintainers = ["Fabrice Bellard"]
 
 [health]
-  score = 74
+  score = 67
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "medium"
+  bus_factor = "high"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "FFmpeg/FFmpeg"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 69363
-  forks = 14967
+  updated_at = "2026-12-20"
+  stars = 69945
+  forks = 15051
   contributors = 313
-  commits_30d = 1027
-  commits_90d = 3362
-  bus_factor_people = 2
-  contributors_90d = 20
+  commits_30d = 1191
+  commits_90d = 3607
+  bus_factor_people = 1
+  contributors_90d = 14
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

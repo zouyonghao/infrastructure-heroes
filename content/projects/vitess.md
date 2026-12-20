@@ -16,14 +16,14 @@ description = 'Database clustering for MySQL'
 [links]
   github = "vitessio/vitess"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 21450
-  forks = 2472
-  contributors = 330
-  commits_30d = 76
-  commits_90d = 339
-  bus_factor_people = 3
-  contributors_90d = 36
+  updated_at = "2026-12-20"
+  stars = 21454
+  forks = 2482
+  contributors = 331
+  commits_30d = 85
+  commits_90d = 337
+  bus_factor_people = 4
+  contributors_90d = 37
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

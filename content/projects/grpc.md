@@ -15,14 +15,14 @@ description = 'High-performance RPC framework'
 [links]
   github = "grpc/grpc"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 45497
-  forks = 11340
-  contributors = 307
-  commits_30d = 100
-  commits_90d = 345
-  bus_factor_people = 7
-  contributors_90d = 56
+  updated_at = "2026-12-20"
+  stars = 45505
+  forks = 11334
+  contributors = 306
+  commits_30d = 101
+  commits_90d = 350
+  bus_factor_people = 9
+  contributors_90d = 58
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

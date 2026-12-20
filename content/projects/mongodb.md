@@ -16,14 +16,14 @@ description = 'Document-oriented NoSQL database'
 [links]
   github = "mongodb/mongo"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 28747
-  forks = 5860
-  contributors = 340
-  commits_30d = 998
-  commits_90d = 2417
-  bus_factor_people = 25
-  contributors_90d = 102
+  updated_at = "2026-12-20"
+  stars = 28750
+  forks = 5861
+  contributors = 341
+  commits_30d = 989
+  commits_90d = 2602
+  bus_factor_people = 21
+  contributors_90d = 89
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

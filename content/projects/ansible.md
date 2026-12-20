@@ -17,14 +17,14 @@ maintainers = ["Jeff Geerling"]
 [links]
   github = "ansible/ansible"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 71713
-  forks = 24355
+  updated_at = "2026-12-20"
+  stars = 71848
+  forks = 24338
   contributors = 373
-  commits_30d = 30
-  commits_90d = 106
+  commits_30d = 21
+  commits_90d = 93
   bus_factor_people = 3
-  contributors_90d = 35
+  contributors_90d = 33
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

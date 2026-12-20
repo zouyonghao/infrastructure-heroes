@@ -7,7 +7,7 @@ description = 'Free implementation of OpenPGP'
 
 maintainers = ["Werner Koch"]
 [health]
-  score = 45
+  score = 48
   funding = "unknown"
   maintenance = "active"
   contributors = "declining"
@@ -18,14 +18,14 @@ maintainers = ["Werner Koch"]
   github = "gpg/gnupg"
 
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 1017
-  forks = 218
+  updated_at = "2026-12-20"
+  stars = 1024
+  forks = 219
   contributors = 74
-  commits_30d = 40
-  commits_90d = 107
+  commits_30d = 48
+  commits_90d = 113
   bus_factor_people = 1
-  contributors_90d = 5
+  contributors_90d = 6
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

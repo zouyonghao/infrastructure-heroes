@@ -17,14 +17,14 @@ maintainers = ["Jordan Walke", "Dan Abramov"]
 [links]
   github = "facebook/react"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 252565
-  forks = 51946
+  updated_at = "2026-12-20"
+  stars = 251540
+  forks = 51922
   contributors = 410
-  commits_30d = 59
-  commits_90d = 152
-  bus_factor_people = 4
-  contributors_90d = 38
+  commits_30d = 80
+  commits_90d = 176
+  bus_factor_people = 3
+  contributors_90d = 37
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

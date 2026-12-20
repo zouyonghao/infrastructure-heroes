@@ -7,24 +7,24 @@ description = 'Progressive JavaScript framework'
 maintainers = ["Evan You"]
 
 [health]
-  score = 84
+  score = 92
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "medium"
+  bus_factor = "low"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "vuejs/core"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 55155
-  forks = 9332
-  contributors = 437
-  commits_30d = 73
-  commits_90d = 187
-  bus_factor_people = 2
-  contributors_90d = 51
+  updated_at = "2026-12-20"
+  stars = 55288
+  forks = 9335
+  contributors = 439
+  commits_30d = 75
+  commits_90d = 175
+  bus_factor_people = 3
+  contributors_90d = 49
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

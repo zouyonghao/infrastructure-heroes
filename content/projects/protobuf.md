@@ -16,14 +16,14 @@ description = 'Language-neutral data serialization'
 [links]
   github = "protocolbuffers/protobuf"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 72227
-  forks = 16392
+  updated_at = "2026-12-20"
+  stars = 72246
+  forks = 16402
   contributors = 366
-  commits_30d = 372
-  commits_90d = 1164
+  commits_30d = 396
+  commits_90d = 1242
   bus_factor_people = 2
-  contributors_90d = 28
+  contributors_90d = 26
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

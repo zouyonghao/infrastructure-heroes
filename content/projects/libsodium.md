@@ -16,12 +16,12 @@ description = 'Modern cryptography library'
 [links]
   github = "jedisct1/libsodium"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 14121
-  forks = 1889
+  updated_at = "2026-12-20"
+  stars = 14127
+  forks = 1890
   contributors = 130
-  commits_30d = 38
-  commits_90d = 92
+  commits_30d = 36
+  commits_90d = 112
   bus_factor_people = 1
   contributors_90d = 4
   commits_sample_truncated = false

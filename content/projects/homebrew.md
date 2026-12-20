@@ -16,14 +16,14 @@ description = 'Package manager for macOS and Linux'
 [links]
   github = "Homebrew/brew"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 50570
-  forks = 11478
+  updated_at = "2026-12-20"
+  stars = 50631
+  forks = 11482
   contributors = 376
-  commits_30d = 735
-  commits_90d = 1885
+  commits_30d = 715
+  commits_90d = 1904
   bus_factor_people = 2
-  contributors_90d = 24
+  contributors_90d = 15
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

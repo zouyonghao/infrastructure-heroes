@@ -7,24 +7,24 @@ description = 'Cybernetically enhanced web apps'
 maintainers = ["Rich Harris"]
 
 [health]
-  score = 100
+  score = 84
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "low"
+  bus_factor = "medium"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "sveltejs/svelte"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 90221
-  forks = 5845
+  updated_at = "2026-12-20"
+  stars = 90277
+  forks = 5508
   contributors = 414
-  commits_30d = 187
-  commits_90d = 263
-  bus_factor_people = 5
-  contributors_90d = 62
+  commits_30d = 273
+  commits_90d = 360
+  bus_factor_people = 2
+  contributors_90d = 63
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

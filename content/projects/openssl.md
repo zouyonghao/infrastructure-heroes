@@ -16,14 +16,14 @@ description = 'Cryptography and SSL/TLS Toolkit'
 [links]
   github = "openssl/openssl"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 31707
-  forks = 11712
+  updated_at = "2026-12-20"
+  stars = 31751
+  forks = 11744
   contributors = 365
   commits_30d = 316
-  commits_90d = 902
-  bus_factor_people = 7
-  contributors_90d = 52
+  commits_90d = 873
+  bus_factor_people = 6
+  contributors_90d = 47
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

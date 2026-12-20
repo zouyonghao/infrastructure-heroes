@@ -16,14 +16,14 @@ description = 'Opinionated code formatter'
 [links]
   github = "prettier/prettier"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 52809
-  forks = 5084
-  contributors = 432
-  commits_30d = 104
-  commits_90d = 379
+  updated_at = "2026-12-20"
+  stars = 52823
+  forks = 5061
+  contributors = 433
+  commits_30d = 133
+  commits_90d = 372
   bus_factor_people = 2
-  contributors_90d = 28
+  contributors_90d = 27
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

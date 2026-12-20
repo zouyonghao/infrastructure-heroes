@@ -16,14 +16,14 @@ description = 'Open source automation server'
 [links]
   github = "jenkinsci/jenkins"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 26849
-  forks = 9889
+  updated_at = "2026-12-20"
+  stars = 26864
+  forks = 9877
   contributors = 297
-  commits_30d = 191
-  commits_90d = 411
+  commits_30d = 209
+  commits_90d = 468
   bus_factor_people = 2
-  contributors_90d = 46
+  contributors_90d = 36
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

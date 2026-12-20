@@ -16,14 +16,14 @@ description = 'Log aggregation system by Grafana'
 [links]
   github = "grafana/loki"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 29649
-  forks = 4259
-  contributors = 445
-  commits_30d = 392
-  commits_90d = 1434
-  bus_factor_people = 4
-  contributors_90d = 32
+  updated_at = "2026-12-20"
+  stars = 29625
+  forks = 4258
+  contributors = 446
+  commits_30d = 377
+  commits_90d = 1444
+  bus_factor_people = 3
+  contributors_90d = 29
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

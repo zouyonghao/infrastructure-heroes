@@ -17,14 +17,14 @@ maintainers = ["David Heinemeier Hansson"]
 [links]
   github = "rails/rails"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 59067
-  forks = 22789
-  contributors = 371
-  commits_30d = 844
-  commits_90d = 2317
+  updated_at = "2026-12-20"
+  stars = 59143
+  forks = 22430
+  contributors = 370
+  commits_30d = 1249
+  commits_90d = 2733
   bus_factor_people = 2
-  contributors_90d = 35
+  contributors_90d = 41
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

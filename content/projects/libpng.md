@@ -6,24 +6,24 @@ logo = "/images/logos/libpng.svg"
 description = 'Official PNG reference library'
 
 [health]
-  score = 37
+  score = 49
   funding = "unknown"
   maintenance = "moderate"
-  contributors = "critical"
+  contributors = "declining"
   bus_factor = "high"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "glennrp/libpng"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 1695
-  forks = 878
-  contributors = 102
-  commits_30d = 8
-  commits_90d = 33
+  updated_at = "2026-12-20"
+  stars = 1699
+  forks = 896
+  contributors = 105
+  commits_30d = 11
+  commits_90d = 38
   bus_factor_people = 1
-  contributors_90d = 4
+  contributors_90d = 7
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

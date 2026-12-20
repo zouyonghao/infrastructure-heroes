@@ -6,7 +6,7 @@ logo = "/images/logos/tomcat.svg"
 description = 'Java Servlet container'
 
 [health]
-  score = 54
+  score = 59
   funding = "unknown"
   maintenance = "active"
   contributors = "declining"
@@ -16,14 +16,14 @@ description = 'Java Servlet container'
 [links]
   github = "apache/tomcat"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 8295
-  forks = 5757
-  contributors = 173
-  commits_30d = 513
-  commits_90d = 1947
+  updated_at = "2026-12-20"
+  stars = 8298
+  forks = 6912
+  contributors = 175
+  commits_30d = 633
+  commits_90d = 2079
   bus_factor_people = 2
-  contributors_90d = 5
+  contributors_90d = 7
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

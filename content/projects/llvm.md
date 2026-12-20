@@ -17,14 +17,14 @@ maintainers = ["Chris Lattner"]
 [links]
   github = "llvm/llvm-project"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 41803
-  forks = 20123
+  updated_at = "2026-12-20"
+  stars = 41883
+  forks = 20272
   contributors = 367
-  commits_30d = 5943
-  commits_90d = 17394
-  bus_factor_people = 25
-  contributors_90d = 115
+  commits_30d = 6027
+  commits_90d = 17844
+  bus_factor_people = 22
+  contributors_90d = 108
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

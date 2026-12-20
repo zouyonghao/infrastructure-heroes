@@ -16,14 +16,14 @@ description = 'Data collector for unified logging'
 [links]
   github = "fluent/fluentd"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 13640
-  forks = 1430
-  contributors = 271
-  commits_30d = 54
-  commits_90d = 119
+  updated_at = "2026-12-20"
+  stars = 13647
+  forks = 1434
+  contributors = 272
+  commits_30d = 64
+  commits_90d = 134
   bus_factor_people = 2
-  contributors_90d = 29
+  contributors_90d = 30
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

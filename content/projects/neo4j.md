@@ -6,7 +6,7 @@ logo = "/images/logos/neo4j.svg"
 description = 'Graph database platform'
 
 [health]
-  score = 86
+  score = 82
   funding = "unknown"
   maintenance = "moderate"
   contributors = "healthy"
@@ -16,12 +16,12 @@ description = 'Graph database platform'
 [links]
   github = "neo4j/neo4j"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 17548
-  forks = 2761
+  updated_at = "2026-12-20"
+  stars = 17571
+  forks = 2767
   contributors = 257
-  commits_30d = 10
-  commits_90d = 538
+  commits_30d = 6
+  commits_90d = 493
   bus_factor_people = 13
   contributors_90d = 53
   commits_sample_truncated = true

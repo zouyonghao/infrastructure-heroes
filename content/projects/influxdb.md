@@ -6,7 +6,7 @@ logo = "/images/logos/influxdb.webp"
 description = 'Time series database'
 
 [health]
-  score = 37
+  score = 35
   funding = "unknown"
   maintenance = "active"
   contributors = "critical"
@@ -16,14 +16,14 @@ description = 'Time series database'
 [links]
   github = "influxdata/influxdb"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 31862
-  forks = 3772
+  updated_at = "2026-12-20"
+  stars = 31870
+  forks = 3775
   contributors = 314
   commits_30d = 0
-  commits_90d = 2
+  commits_90d = 1
   bus_factor_people = 1
-  contributors_90d = 2
+  contributors_90d = 1
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

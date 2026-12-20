@@ -17,14 +17,14 @@ maintainers = ["Matt Klein"]
 [links]
   github = "envoyproxy/envoy"
 [metrics]
-  updated_at = "2026-12-13"
-  stars = 29373
-  forks = 5788
-  contributors = 381
-  commits_30d = 552
-  commits_90d = 1597
-  bus_factor_people = 8
-  contributors_90d = 74
+  updated_at = "2026-12-20"
+  stars = 29408
+  forks = 5803
+  contributors = 380
+  commits_30d = 558
+  commits_90d = 1666
+  bus_factor_people = 9
+  contributors_90d = 76
   commits_sample_truncated = true
   contributors_unavailable = false
 +++
