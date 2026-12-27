@@ -6,7 +6,7 @@ logo = "/images/logos/scylladb.svg"
 description = 'High-performance NoSQL database'
 
 [health]
-  score = 90
+  score = 82
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -16,14 +16,14 @@ description = 'High-performance NoSQL database'
 [links]
   github = "scylladb/scylladb"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 15886
-  forks = 1537
-  contributors = 187
-  commits_30d = 1265
-  commits_90d = 4274
-  bus_factor_people = 6
-  contributors_90d = 33
+  updated_at = "2026-12-27"
+  stars = 15938
+  forks = 1547
+  contributors = 188
+  commits_30d = 1076
+  commits_90d = 3819
+  bus_factor_people = 4
+  contributors_90d = 28
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

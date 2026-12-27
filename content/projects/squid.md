@@ -6,24 +6,24 @@ logo = "/images/logos/squid.webp"
 description = 'Caching proxy for the web'
 
 [health]
-  score = 59
+  score = 78
   funding = "unknown"
   maintenance = "active"
-  contributors = "declining"
+  contributors = "healthy"
   bus_factor = "medium"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "squid-cache/squid"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 3190
-  forks = 680
-  contributors = 192
-  commits_30d = 2
-  commits_90d = 25
+  updated_at = "2026-12-27"
+  stars = 3202
+  forks = 683
+  contributors = 195
+  commits_30d = 10
+  commits_90d = 28
   bus_factor_people = 2
-  contributors_90d = 7
+  contributors_90d = 11
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

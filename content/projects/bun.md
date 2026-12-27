@@ -17,12 +17,12 @@ maintainers = ["Jarred Sumner"]
 [links]
   github = "oven-sh/bun"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 97437
-  forks = 5254
+  updated_at = "2026-12-27"
+  stars = 97573
+  forks = 5300
   contributors = 448
-  commits_30d = 599
-  commits_90d = 1255
+  commits_30d = 568
+  commits_90d = 1159
   bus_factor_people = 2
   contributors_90d = 5
   commits_sample_truncated = true

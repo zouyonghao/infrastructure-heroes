@@ -7,7 +7,7 @@ description = 'Modern Python web framework'
 maintainers = ["Sebastian Ramirez"]
 
 [health]
-  score = 64
+  score = 67
   funding = "unknown"
   maintenance = "active"
   contributors = "declining"
@@ -17,14 +17,14 @@ maintainers = ["Sebastian Ramirez"]
 [links]
   github = "fastapi/fastapi"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 105570
-  forks = 10409
+  updated_at = "2026-12-27"
+  stars = 105764
+  forks = 10364
   contributors = 457
-  commits_30d = 90
-  commits_90d = 511
+  commits_30d = 126
+  commits_90d = 545
   bus_factor_people = 2
-  contributors_90d = 5
+  contributors_90d = 6
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

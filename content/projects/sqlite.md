@@ -17,12 +17,12 @@ maintainers = ["D. Richard Hipp"]
 [links]
   github = "sqlite/sqlite"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 11406
-  forks = 1764
+  updated_at = "2026-12-27"
+  stars = 11466
+  forks = 1774
   contributors = 0
-  commits_30d = 534
-  commits_90d = 1354
+  commits_30d = 520
+  commits_90d = 1396
   bus_factor_people = 2
   contributors_90d = 4
   commits_sample_truncated = true

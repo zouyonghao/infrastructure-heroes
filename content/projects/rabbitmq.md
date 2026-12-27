@@ -6,24 +6,24 @@ logo = "/images/logos/rabbitmq.svg"
 description = 'Message broker software'
 
 [health]
-  score = 68
+  score = 84
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "high"
+  bus_factor = "medium"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "rabbitmq/rabbitmq-server"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 14013
-  forks = 4041
-  contributors = 286
-  commits_30d = 418
-  commits_90d = 1199
-  bus_factor_people = 1
-  contributors_90d = 9
+  updated_at = "2026-12-27"
+  stars = 14023
+  forks = 4039
+  contributors = 287
+  commits_30d = 417
+  commits_90d = 1173
+  bus_factor_people = 2
+  contributors_90d = 10
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

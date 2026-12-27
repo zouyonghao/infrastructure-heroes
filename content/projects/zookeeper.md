@@ -6,7 +6,7 @@ logo = "/images/logos/zookeeper.svg"
 description = 'Distributed coordination service'
 
 [health]
-  score = 70
+  score = 66
   funding = "unknown"
   maintenance = "moderate"
   contributors = "healthy"
@@ -16,14 +16,14 @@ description = 'Distributed coordination service'
 [links]
   github = "apache/zookeeper"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 12855
-  forks = 7334
-  contributors = 267
-  commits_30d = 10
-  commits_90d = 43
+  updated_at = "2026-12-27"
+  stars = 12856
+  forks = 7330
+  contributors = 268
+  commits_30d = 4
+  commits_90d = 44
   bus_factor_people = 2
-  contributors_90d = 15
+  contributors_90d = 16
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

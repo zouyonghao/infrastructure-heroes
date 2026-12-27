@@ -7,7 +7,7 @@ description = 'JavaScript runtime built on V8'
 maintainers = ["Ryan Dahl", "Matteo Collina"]
 
 [health]
-  score = 92
+  score = 100
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -17,14 +17,14 @@ maintainers = ["Ryan Dahl", "Matteo Collina"]
 [links]
   github = "nodejs/node"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 122626
-  forks = 37545
+  updated_at = "2026-12-27"
+  stars = 122701
+  forks = 37569
   contributors = 418
-  commits_30d = 663
-  commits_90d = 1716
-  bus_factor_people = 3
-  contributors_90d = 54
+  commits_30d = 592
+  commits_90d = 1659
+  bus_factor_people = 7
+  contributors_90d = 66
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

@@ -17,14 +17,14 @@ maintainers = ["Ryan Dahl"]
 [links]
   github = "denoland/deno"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 109142
-  forks = 6639
+  updated_at = "2026-12-27"
+  stars = 109103
+  forks = 6659
   contributors = 429
-  commits_30d = 31
-  commits_90d = 67
+  commits_30d = 43
+  commits_90d = 73
   bus_factor_people = 1
-  contributors_90d = 23
+  contributors_90d = 21
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

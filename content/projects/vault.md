@@ -7,24 +7,24 @@ description = 'Secrets management tool'
 maintainers = ["Mitchell Hashimoto"]
 
 [health]
-  score = 43
+  score = 77
   funding = "unknown"
   maintenance = "active"
-  contributors = "critical"
+  contributors = "healthy"
   bus_factor = "high"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "hashicorp/vault"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 36649
-  forks = 4856
-  contributors = 385
-  commits_30d = 149
-  commits_90d = 752
+  updated_at = "2026-12-27"
+  stars = 36725
+  forks = 4866
+  contributors = 386
+  commits_30d = 115
+  commits_90d = 690
   bus_factor_people = 1
-  contributors_90d = 1
+  contributors_90d = 16
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

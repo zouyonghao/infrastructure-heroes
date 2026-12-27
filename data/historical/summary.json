@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-20T04:38:11.027308",
-  "total_snapshots": 48,
+  "generated_at": "2026-12-27T05:17:20.583831",
+  "total_snapshots": 49,
   "date_range": {
     "from": "2026-02-08",
-    "to": "2026-12-20"
+    "to": "2026-12-27"
   },
   "current_status": {
-    "critical": 17,
-    "warning": 22,
-    "healthy": 69,
-    "avg_score": 77.19444444444444,
+    "critical": 14,
+    "warning": 26,
+    "healthy": 68,
+    "avg_score": 77.50925925925925,
     "unrated": 0,
     "total_projects": 108
   },
   "score_methodology_version": "2.1",
-  "last_scored_date": "2026-12-20",
+  "last_scored_date": "2026-12-27",
   "trends": {
     "avg_score_over_time": [
       {
@@ -68,6 +68,10 @@
       {
         "date": "2026-12-20",
         "value": 77.19444444444444
+      },
+      {
+        "date": "2026-12-27",
+        "value": 77.50925925925925
       }
     ],
     "critical_count_over_time": [
@@ -122,12 +126,16 @@
       {
         "date": "2026-12-20",
         "value": 17
+      },
+      {
+        "date": "2026-12-27",
+        "value": 14
       }
     ],
     "score_distribution": {
-      "healthy": 69,
-      "warning": 22,
-      "critical": 17
+      "healthy": 68,
+      "warning": 26,
+      "critical": 14
     }
   }
 }

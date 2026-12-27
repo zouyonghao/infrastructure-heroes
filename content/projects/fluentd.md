@@ -6,24 +6,24 @@ logo = "/images/logos/fluentd.webp"
 description = 'Data collector for unified logging'
 
 [health]
-  score = 82
+  score = 90
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "medium"
+  bus_factor = "low"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "fluent/fluentd"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 13647
-  forks = 1434
-  contributors = 272
-  commits_30d = 64
-  commits_90d = 134
-  bus_factor_people = 2
-  contributors_90d = 30
+  updated_at = "2026-12-27"
+  stars = 13652
+  forks = 1439
+  contributors = 276
+  commits_30d = 67
+  commits_90d = 147
+  bus_factor_people = 3
+  contributors_90d = 34
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

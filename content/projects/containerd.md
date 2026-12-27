@@ -16,14 +16,14 @@ description = 'Industry-standard container runtime'
 [links]
   github = "containerd/containerd"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 21609
-  forks = 4272
+  updated_at = "2026-12-27"
+  stars = 21661
+  forks = 4313
   contributors = 421
-  commits_30d = 186
-  commits_90d = 489
+  commits_30d = 228
+  commits_90d = 529
   bus_factor_people = 2
-  contributors_90d = 27
+  contributors_90d = 24
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

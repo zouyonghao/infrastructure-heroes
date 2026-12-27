@@ -16,14 +16,14 @@ description = 'Workflow orchestration platform'
 [links]
   github = "apache/airflow"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 47991
-  forks = 18651
+  updated_at = "2026-12-27"
+  stars = 48094
+  forks = 18773
   contributors = 410
-  commits_30d = 883
-  commits_90d = 2955
-  bus_factor_people = 15
-  contributors_90d = 85
+  commits_30d = 931
+  commits_90d = 2901
+  bus_factor_people = 9
+  contributors_90d = 74
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

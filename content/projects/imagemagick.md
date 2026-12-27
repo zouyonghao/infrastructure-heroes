@@ -16,14 +16,14 @@ description = 'Image manipulation toolkit'
 [links]
   github = "ImageMagick/ImageMagick"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 18119
-  forks = 1742
-  contributors = 235
-  commits_30d = 522
-  commits_90d = 973
+  updated_at = "2026-12-27"
+  stars = 18164
+  forks = 1758
+  contributors = 248
+  commits_30d = 496
+  commits_90d = 1061
   bus_factor_people = 1
-  contributors_90d = 15
+  contributors_90d = 28
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

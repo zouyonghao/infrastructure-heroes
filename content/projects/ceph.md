@@ -6,24 +6,24 @@ logo = "/images/logos/ceph.svg"
 description = 'Distributed storage system'
 
 [health]
-  score = 90
+  score = 74
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "low"
+  bus_factor = "medium"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "ceph/ceph"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 17339
-  forks = 6634
-  contributors = 289
-  commits_30d = 1448
-  commits_90d = 4194
-  bus_factor_people = 5
-  contributors_90d = 31
+  updated_at = "2026-12-27"
+  stars = 17364
+  forks = 6643
+  contributors = 287
+  commits_30d = 1372
+  commits_90d = 4315
+  bus_factor_people = 2
+  contributors_90d = 25
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

@@ -16,14 +16,14 @@ description = 'JavaScript package manager'
 [links]
   github = "npm/cli"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 10310
-  forks = 5129
+  updated_at = "2026-12-27"
+  stars = 10325
+  forks = 5183
   contributors = 419
   commits_30d = 12
-  commits_90d = 55
+  commits_90d = 51
   bus_factor_people = 3
-  contributors_90d = 16
+  contributors_90d = 15
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

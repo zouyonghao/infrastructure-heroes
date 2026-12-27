@@ -16,14 +16,14 @@ description = 'Distributed event streaming platform'
 [links]
   github = "apache/kafka"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 34513
-  forks = 15777
+  updated_at = "2026-12-27"
+  stars = 34551
+  forks = 15809
   contributors = 356
-  commits_30d = 283
-  commits_90d = 751
+  commits_30d = 290
+  commits_90d = 766
   bus_factor_people = 14
-  contributors_90d = 72
+  contributors_90d = 75
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

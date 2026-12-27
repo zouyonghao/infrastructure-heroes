@@ -16,14 +16,14 @@ description = 'GitOps tool for Kubernetes'
 [links]
   github = "fluxcd/flux2"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 8821
-  forks = 851
+  updated_at = "2026-12-27"
+  stars = 8876
+  forks = 863
   contributors = 214
-  commits_30d = 51
-  commits_90d = 206
+  commits_30d = 34
+  commits_90d = 204
   bus_factor_people = 2
-  contributors_90d = 27
+  contributors_90d = 26
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

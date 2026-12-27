@@ -16,14 +16,14 @@ description = 'Distributed search and analytics engine'
 [links]
   github = "elastic/elasticsearch"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 79619
-  forks = 26142
+  updated_at = "2026-12-27"
+  stars = 79658
+  forks = 26099
   contributors = 356
-  commits_30d = 1878
-  commits_90d = 4816
-  bus_factor_people = 12
-  contributors_90d = 67
+  commits_30d = 1707
+  commits_90d = 4802
+  bus_factor_people = 9
+  contributors_90d = 63
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

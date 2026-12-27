@@ -16,14 +16,14 @@ description = 'Container runtime and toolkit'
 [links]
   github = "moby/moby"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 72413
-  forks = 19286
+  updated_at = "2026-12-27"
+  stars = 72520
+  forks = 19192
   contributors = 399
-  commits_30d = 314
-  commits_90d = 1045
+  commits_30d = 239
+  commits_90d = 997
   bus_factor_people = 1
-  contributors_90d = 17
+  contributors_90d = 18
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

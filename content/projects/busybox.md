@@ -16,9 +16,9 @@ description = 'The Swiss Army Knife of Embedded Linux'
 [links]
   github = "mirror/busybox"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 2206
-  forks = 768
+  updated_at = "2026-12-27"
+  stars = 2209
+  forks = 769
   contributors = 289
   commits_30d = 0
   commits_90d = 0

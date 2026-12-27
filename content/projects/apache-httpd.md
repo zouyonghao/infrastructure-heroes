@@ -16,14 +16,14 @@ description = 'Most widely used web server software'
 [links]
   github = "apache/httpd"
 [metrics]
-  updated_at = "2026-12-20"
+  updated_at = "2026-12-27"
   stars = 4056
-  forks = 1340
-  contributors = 73
-  commits_30d = 200
-  commits_90d = 575
+  forks = 1348
+  contributors = 76
+  commits_30d = 199
+  commits_90d = 580
   bus_factor_people = 3
-  contributors_90d = 21
+  contributors_90d = 23
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

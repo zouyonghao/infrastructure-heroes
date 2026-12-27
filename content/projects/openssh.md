@@ -17,14 +17,14 @@ maintainers = ["Theo de Raadt"]
 [links]
   github = "openssh/openssh-portable"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 4254
-  forks = 2269
-  contributors = 138
-  commits_30d = 390
-  commits_90d = 595
+  updated_at = "2026-12-27"
+  stars = 4271
+  forks = 2280
+  contributors = 141
+  commits_30d = 380
+  commits_90d = 641
   bus_factor_people = 1
-  contributors_90d = 10
+  contributors_90d = 12
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

@@ -17,14 +17,14 @@ maintainers = ["Igor Sysoev"]
 [links]
   github = "nginx/nginx"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 34549
-  forks = 8537
-  contributors = 125
-  commits_30d = 43
-  commits_90d = 132
+  updated_at = "2026-12-27"
+  stars = 34685
+  forks = 8439
+  contributors = 126
+  commits_30d = 41
+  commits_90d = 135
   bus_factor_people = 3
-  contributors_90d = 28
+  contributors_90d = 29
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

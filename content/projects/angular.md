@@ -7,7 +7,7 @@ description = 'TypeScript-based web framework'
 maintainers = ["Misko Hevery", "John Papa"]
 
 [health]
-  score = 92
+  score = 100
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -17,14 +17,14 @@ maintainers = ["Misko Hevery", "John Papa"]
 [links]
   github = "angular/angular"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 101617
-  forks = 27486
+  updated_at = "2026-12-27"
+  stars = 101634
+  forks = 27455
   contributors = 374
-  commits_30d = 332
-  commits_90d = 1275
-  bus_factor_people = 3
-  contributors_90d = 28
+  commits_30d = 346
+  commits_90d = 1260
+  bus_factor_people = 6
+  contributors_90d = 43
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

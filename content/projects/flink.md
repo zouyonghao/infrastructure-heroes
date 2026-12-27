@@ -16,14 +16,14 @@ description = 'Stream processing framework'
 [links]
   github = "apache/flink"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 26530
-  forks = 14138
+  updated_at = "2026-12-27"
+  stars = 26543
+  forks = 14134
   contributors = 286
-  commits_30d = 222
-  commits_90d = 617
+  commits_30d = 174
+  commits_90d = 601
   bus_factor_people = 3
-  contributors_90d = 36
+  contributors_90d = 41
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

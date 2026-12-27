@@ -6,24 +6,24 @@ logo = "/images/logos/actions-runner.svg"
 description = 'Self-hosted runner for GitHub Actions'
 
 [health]
-  score = 66
+  score = 63
   funding = "unknown"
   maintenance = "active"
-  contributors = "healthy"
+  contributors = "declining"
   bus_factor = "high"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "actions/runner"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 6470
-  forks = 1533
+  updated_at = "2026-12-27"
+  stars = 6488
+  forks = 1541
   contributors = 169
-  commits_30d = 35
-  commits_90d = 104
+  commits_30d = 28
+  commits_90d = 97
   bus_factor_people = 1
-  contributors_90d = 9
+  contributors_90d = 8
   commits_sample_truncated = false
   contributors_unavailable = false
 +++

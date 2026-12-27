@@ -6,23 +6,23 @@ logo = "/images/logos/clickhouse.svg"
 description = 'Column-oriented OLAP database'
 
 [health]
-  score = 77
+  score = 84
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
-  bus_factor = "high"
+  bus_factor = "medium"
   methodology_version = "2.1"
   assessment = "automated"
 [links]
   github = "ClickHouse/ClickHouse"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 51616
-  forks = 9491
+  updated_at = "2026-12-27"
+  stars = 51787
+  forks = 9548
   contributors = 307
-  commits_30d = 19312
-  commits_90d = 53325
-  bus_factor_people = 1
+  commits_30d = 22287
+  commits_90d = 57439
+  bus_factor_people = 2
   contributors_90d = 15
   commits_sample_truncated = true
   contributors_unavailable = false

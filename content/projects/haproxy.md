@@ -16,14 +16,14 @@ description = 'High-performance load balancer'
 [links]
   github = "haproxy/haproxy"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 7070
-  forks = 997
-  contributors = 307
-  commits_30d = 431
-  commits_90d = 1368
+  updated_at = "2026-12-27"
+  stars = 7087
+  forks = 1003
+  contributors = 305
+  commits_30d = 321
+  commits_90d = 1375
   bus_factor_people = 3
-  contributors_90d = 18
+  contributors_90d = 19
   commits_sample_truncated = true
   contributors_unavailable = false
 +++

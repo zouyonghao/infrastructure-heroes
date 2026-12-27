@@ -17,12 +17,12 @@ maintainers = ["Anders Hejlsberg"]
 [links]
   github = "microsoft/TypeScript"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 112103
-  forks = 13984
+  updated_at = "2026-12-27"
+  stars = 112215
+  forks = 13950
   contributors = 344
-  commits_30d = 118
-  commits_90d = 500
+  commits_30d = 93
+  commits_90d = 462
   bus_factor_people = 2
   contributors_90d = 36
   commits_sample_truncated = true

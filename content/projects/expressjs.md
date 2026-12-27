@@ -17,9 +17,9 @@ maintainers = ["TJ Holowaychuk"]
 [links]
   github = "expressjs/express"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 69804
-  forks = 25789
+  updated_at = "2026-12-27"
+  stars = 69915
+  forks = 25664
   contributors = 334
   commits_30d = 0
   commits_90d = 16

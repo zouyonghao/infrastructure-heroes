@@ -6,7 +6,7 @@ logo = "/images/logos/memcached.svg"
 description = 'Distributed memory caching system'
 
 [health]
-  score = 58
+  score = 67
   funding = "unknown"
   maintenance = "active"
   contributors = "healthy"
@@ -16,14 +16,14 @@ description = 'Distributed memory caching system'
 [links]
   github = "memcached/memcached"
 [metrics]
-  updated_at = "2026-12-20"
-  stars = 14333
+  updated_at = "2026-12-27"
+  stars = 14337
   forks = 3344
-  contributors = 203
-  commits_30d = 51
-  commits_90d = 54
+  contributors = 204
+  commits_30d = 56
+  commits_90d = 65
   bus_factor_people = 1
-  contributors_90d = 9
+  contributors_90d = 10
   commits_sample_truncated = false
   contributors_unavailable = false
 +++
